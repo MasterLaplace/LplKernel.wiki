@@ -11,3 +11,4 @@
 - 2026-10-04: [SemVer everywhere, the build as metadata](Decision-2026-10-04-SemVer-everywhere)
 - 2026-10-04: [The compiler enforces the architecture boundary](Decision-2026-10-04-The-compiler-enforces-the-architecture-boundary)
 - 2026-10-05: [One kind of content per file](Decision-2026-10-05-One-kind-of-content-per-file)
+- 2026-10-05: [Siblings pinned by a lock, each versioned in its config.h](Decision-2026-10-05-Siblings-pinned-by-a-lock-versioned-in-config-h)
